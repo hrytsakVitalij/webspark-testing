@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+*:focus {
+  outline: none;
+}
+
+body {
+  position: relative;
+  font-family: $base-font-family;
+  font-size: $base-font-size;
+  line-height: $base-line-height;
+  font-weight: $base-font-weight;
+  color: $base-color;
+  -webkit-font-smoothing: antialiased;
+  background: #FAFAFA;
+
+  @media (max-width: $mobile) {
+    font-size: 16px;
+  }
+}
+
+.content {
+  overflow: hidden;
+}
+
+a {
+  color: $base-color;
+  text-decoration: none;
+  outline: none;
+  transition: all .3s ease;
+  opacity: 1;
+
+  &:hover,
+  &:focus {
+    color: $base-color;
+    text-decoration: none;
+    outline: none !important;
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: calc(876px + 40px);
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+textarea {
+  -webkit-appearance: none;
+  background-clip: padding-box;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+//clearfix
+.clearfix {
+  &:before,
+  &:after {
+    content: " ";
+    display: table;
+  }
+
+  &:after {
+    clear: both;
+  }
+}
+
+
+input::placeholder {
+  font-weight: 600;
+  text-align: left
+}
